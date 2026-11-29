@@ -1,0 +1,6 @@
+{
+  // Don't auto-activate forecast-service/.venv in every new terminal.
+  // Activate it manually only when working on the Python forecasting service.
+  "python.terminal.activateEnvironment": false,
+  "python.defaultInterpreterPath": "${workspaceFolder}/forecast-service/.venv/Scripts/python.exe"
+}
