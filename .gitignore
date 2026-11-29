@@ -11,3 +11,6 @@ __pycache__/
 .venv/
 forecast-service/.venv/
 .pytest_cache/
+
+# Local AI-assistant settings
+.claude/
