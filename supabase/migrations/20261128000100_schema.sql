@@ -1,4 +1,4 @@
--- ReMedi.ai — core schema
+-- ReMedi Health — core schema
 -- Text columns with CHECK constraints are used instead of Postgres enums so that
 -- values can be extended with a simple migration.
 

@@ -5,8 +5,8 @@ import { runRpc } from './rpc';
 import { emptyDB, generateDemoData, type DemoDB } from '../demo/generator';
 import { todayISO } from '@/domain/dates';
 
-const DB_KEY = 'remedi-demo-db-v1';
-const SESSION_KEY = 'remedi-demo-session-v1';
+const DB_KEY = 'remedi-health-demo-db-v1';
+const SESSION_KEY = 'remedi-health-demo-session-v1';
 const LATENCY_MS = 120;
 
 function safeGet(key: string): string | null {

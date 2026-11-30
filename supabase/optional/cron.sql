@@ -6,9 +6,9 @@
 create extension if not exists pg_cron;
 
 select cron.schedule(
-  'remedi-daily-alerts',
+  'remedi-health-daily-alerts',
   '0 6 * * *',
   $$ select public.refresh_alerts(null) $$
 );
 
--- To remove: select cron.unschedule('remedi-daily-alerts');
+-- To remove: select cron.unschedule('remedi-health-daily-alerts');

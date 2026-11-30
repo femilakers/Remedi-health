@@ -1,4 +1,4 @@
--- ReMedi.ai — helper functions, triggers and server-side operations (RPCs)
+-- ReMedi Health — helper functions, triggers and server-side operations (RPCs)
 --
 -- Every operation that changes stock, eligibility or workflow status runs here as a
 -- SECURITY DEFINER function so the rules cannot be bypassed from the browser.

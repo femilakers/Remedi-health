@@ -1,4 +1,4 @@
--- ReMedi.ai — Row Level Security and privileges
+-- ReMedi Health — Row Level Security and privileges
 --
 -- Principles
 --  * Anonymous users get nothing.

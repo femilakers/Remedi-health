@@ -1,7 +1,7 @@
 import { store } from '@/data';
 import type { AppNotification, UUID } from '@/types/domain';
 
-const LAST_REFRESH_KEY = 'remedi-alerts-refreshed';
+const LAST_REFRESH_KEY = 'remedi-health-alerts-refreshed';
 
 export const notificationService = {
   list(limit = 200): Promise<AppNotification[]> {

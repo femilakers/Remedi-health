@@ -1,4 +1,4 @@
-# ReMedi.ai
+# ReMedi Health
 
 **Pharmaceutical sustainability and maternal medication safety platform** for hospitals, pharmacies and
 primary health centres, designed for Nigeria and adaptable elsewhere. Aligned with UN **SDG 12**

@@ -94,13 +94,13 @@ const HISTORY_DAYS = 120;
 
 interface DemoPerson { key: string; name: string; email: string; role: AppRole; facility: number | null; membershipRole: MembershipRole | null }
 const PEOPLE: DemoPerson[] = [
-  { key: 'platform', name: 'Tunde Bakare (Demo)', email: 'platform.admin@demo.remedi.local', role: 'platform_admin', facility: null, membershipRole: null },
-  { key: 'h1admin', name: 'Adaeze Okafor (Demo)', email: 'hospital.admin@demo.remedi.local', role: 'hospital_admin', facility: 0, membershipRole: 'hospital_admin' },
-  { key: 'h1pharm', name: 'Ibrahim Sule (Demo)', email: 'pharmacist@demo.remedi.local', role: 'pharmacist', facility: 0, membershipRole: 'pharmacist' },
-  { key: 'h1staff', name: 'Grace Effiong (Demo)', email: 'staff@demo.remedi.local', role: 'facility_staff', facility: 0, membershipRole: 'facility_staff' },
-  { key: 'reviewer', name: 'Dr. Ngozi Eze (Demo)', email: 'clinical.reviewer@demo.remedi.local', role: 'clinical_reviewer', facility: 1, membershipRole: 'clinical_reviewer' },
-  { key: 'h2pharm', name: 'Musa Abdullahi (Demo)', email: 'pharmacist.savannah@demo.remedi.local', role: 'pharmacist', facility: 1, membershipRole: 'pharmacist' },
-  { key: 'h3pharm', name: 'Blessing Ade (Demo)', email: 'pharmacist.riverside@demo.remedi.local', role: 'pharmacist', facility: 2, membershipRole: 'pharmacist' },
+  { key: 'platform', name: 'Tunde Bakare (Demo)', email: 'platform.admin@demo.remedi-health.local', role: 'platform_admin', facility: null, membershipRole: null },
+  { key: 'h1admin', name: 'Adaeze Okafor (Demo)', email: 'hospital.admin@demo.remedi-health.local', role: 'hospital_admin', facility: 0, membershipRole: 'hospital_admin' },
+  { key: 'h1pharm', name: 'Ibrahim Sule (Demo)', email: 'pharmacist@demo.remedi-health.local', role: 'pharmacist', facility: 0, membershipRole: 'pharmacist' },
+  { key: 'h1staff', name: 'Grace Effiong (Demo)', email: 'staff@demo.remedi-health.local', role: 'facility_staff', facility: 0, membershipRole: 'facility_staff' },
+  { key: 'reviewer', name: 'Dr. Ngozi Eze (Demo)', email: 'clinical.reviewer@demo.remedi-health.local', role: 'clinical_reviewer', facility: 1, membershipRole: 'clinical_reviewer' },
+  { key: 'h2pharm', name: 'Musa Abdullahi (Demo)', email: 'pharmacist.savannah@demo.remedi-health.local', role: 'pharmacist', facility: 1, membershipRole: 'pharmacist' },
+  { key: 'h3pharm', name: 'Blessing Ade (Demo)', email: 'pharmacist.riverside@demo.remedi-health.local', role: 'pharmacist', facility: 2, membershipRole: 'pharmacist' },
 ];
 export const DEMO_PEOPLE = PEOPLE;
 
@@ -125,7 +125,7 @@ export function generateDemoData(today: string, seed = 20261128): DemoDB {
     db.facilities.push({
       id: id(), code: `NG-DEMO0${i + 1}`, name, facility_type: type, state, lga,
       address: `${10 + i * 7} Example Road, ${lga} (fictional address)`,
-      license_number: `DEMO-LIC-${1000 + i}`, contact_email: `facility${i + 1}@demo.remedi.local`,
+      license_number: `DEMO-LIC-${1000 + i}`, contact_email: `facility${i + 1}@demo.remedi-health.local`,
       contact_phone: null, verification_status: status,
       verification_note: status === 'pending' ? 'Awaiting licence document review (demo).' : null,
       verified_at: status === 'verified' ? created : null, verified_by: null, is_demo: true, created_by: null,

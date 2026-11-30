@@ -1,4 +1,4 @@
-"""ReMedi.ai forecasting service (FastAPI).
+"""ReMedi Health forecasting service (FastAPI).
 
 The service is stateless: it receives an anonymous daily consumption series (numbers only — no
 facility, medicine or patient identifiers) and returns a forecast. It never touches the database,
@@ -16,7 +16,7 @@ from pydantic import BaseModel, Field, field_validator
 
 from .forecasting import forecast_demand
 
-app = FastAPI(title="ReMedi.ai Forecasting Service", version="0.1.0")
+app = FastAPI(title="ReMedi Health Forecasting Service", version="0.1.0")
 
 origins = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "http://localhost:5173").split(",") if o.strip()]
 app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["POST", "GET"], allow_headers=["Content-Type"])

@@ -16,11 +16,11 @@ export function Brand({ dark, compact }: { dark?: boolean; compact?: boolean }) 
       <BrandMark className={dark ? 'ring-1 ring-white/10 rounded-lg' : ''} />
       {!compact && (
         <div className="leading-tight">
-          <p className={cn('text-sm font-semibold tracking-tight', dark ? 'text-white' : 'text-navy-900')}>ReMedi.ai</p>
+          <p className={cn('text-sm font-semibold tracking-tight', dark ? 'text-white' : 'text-navy-900')}>ReMedi Health</p>
           <p className={cn('text-[11px]', dark ? 'text-navy-100/60' : 'text-ink-3')}>Pharmaceutical intelligence</p>
         </div>
       )}
-      {compact && <p className="text-sm font-semibold text-navy-900">ReMedi.ai</p>}
+      {compact && <p className="text-sm font-semibold text-navy-900">ReMedi Health</p>}
     </div>
   );
 }
